@@ -110,7 +110,7 @@ section{padding:clamp(88px,11vw,140px) 0 0}
 .sec-head{margin-bottom:clamp(36px,5vw,56px)}
 
 /* ---------- PROGETTI DA APRIRE ---------- */
-.open-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,40px)}
+.open-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,4vw,56px) clamp(28px,3vw,40px)}
 .open-item img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:left top;border:1px solid var(--line);border-radius:var(--radius);transition:border-color .2s}
 .open-item a.shot:hover img{border-color:var(--teal)}
 .open-item a.shot{display:block;border-radius:var(--radius)}
@@ -308,7 +308,7 @@ dialog.lb[open]{animation:lbIn .35s var(--ease)}
     <div class="wrap">
       <div class="sec-head">
         <h2 class="sec-title" id="h-progetti">Da aprire e provare</h2>
-        <p class="sec-lead">Tre lavori online, realizzati con agenti IA.</p>
+        <p class="sec-lead">Quattro lavori da guardare, realizzati con agenti IA.</p>
       </div>
       <div class="open-grid">
         <article class="open-item">
@@ -316,6 +316,12 @@ dialog.lb[open]{animation:lbIn .35s var(--ease)}
           <h3>Controllo fatture</h3>
           <p>Dice cosa verificare prima di pagare: IBAN cambiati, doppioni, importi fuori scala. La decisione resta a una persona.</p>
           <p class="open-links"><a href="https://ilcivez.github.io/controllo-fatture/" target="_blank" rel="noopener">Apri la demo</a><a href="https://github.com/IlCivez/controllo-fatture" target="_blank" rel="noopener">Codice su GitHub</a></p>
+        </article>
+        <article class="open-item">
+          <a class="shot" href="https://github.com/IlCivez/glpi-helpdesk" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/glpi.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <h3>Helpdesk per ERP e CRM</h3>
+          <p>Il software libero GLPI configurato per un'azienda inventata: le regole assegnano ogni richiesta al gruppo giusto, con i tempi di risposta.</p>
+          <p class="open-links"><a href="https://github.com/IlCivez/glpi-helpdesk" target="_blank" rel="noopener">Configurazione su GitHub</a></p>
         </article>
         <article class="open-item">
           <a class="shot" href="https://www.womenscyclingnews.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/wcn-home.webp" width="1280" height="800" alt="" loading="lazy"></a>
